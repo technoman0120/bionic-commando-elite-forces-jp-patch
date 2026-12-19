@@ -12,6 +12,12 @@
 - BPS対応のパッチツールで、対象ROMにBPSを適用してください。参考： [Floating IPS](https://github.com/Alcaro/Flips)
 - このリポジトリにROM本体は含まれていません。
 
+## スクリーンショット
+
+| オープニング | 通信画面 | ステージ内の会話 |
+| :---: | :---: | :---: |
+| <img src="screenshots/opening.png" alt="オープニング" width="240"> | <img src="screenshots/communications.png" alt="通信画面" width="240"> | <img src="screenshots/in-stage-dialogue.png" alt="ステージ内の会話" width="240"> |
+
 ## 不具合報告
 
 [Issues](../../issues) に、パッチのバージョン・場面・再現手順・使用した本体やエミュレーターを書いてください。スクリーンショットがあると助かります。ROM本体や個人情報は添付しないでください。
